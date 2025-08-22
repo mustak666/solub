@@ -1,0 +1,276 @@
+@use '../utils' as *;
+
+
+
+
+
+.tpFadeInUp {
+	opacity: 0; /* Start invisible */
+	animation: tpFadeInUp 2s ease-out forwards; /* 2 seconds duration, ease-out effect */
+  }
+  @keyframes tpFadeInUp {
+	0% {
+		opacity: 0;
+		transform: translateY(60px); /* Start slightly below */
+	}
+	100% {
+		opacity: 1;
+		transform: translateY(0); /* End at original position */
+	}
+  }
+  
+  .tpslideInUp {
+	  opacity: 0; /* Start invisible */
+	  animation: tpslideInUp 2s ease-out forwards; /* 2 seconds duration, ease-out effect */
+	}
+  @keyframes tpslideInUp {
+	  from {
+		transform: translateY(100%);
+		opacity: 0;
+	  }
+	  to {
+		transform: translateY(0);
+		opacity: 1;
+	  }
+	}
+  
+	.tpfadeInLeft {
+	  opacity: 0; /* Start invisible */
+	  animation: tpfadeInLeft 2s ease-out forwards; /* 2 seconds duration, ease-out effect */
+	}
+	@keyframes tpfadeInLeft {
+	  0% {
+		  opacity: 0;
+		  transform: translateX(-20px); /* Start slightly to the left */
+	  }
+	  100% {
+		  opacity: 1;
+		  transform: translateX(0); /* End at original position */
+	  }
+  }
+  
+	.tpSkillInLeft {
+	  opacity: 0; /* Start invisible */
+	  animation: tpSkillInLeft 2s ease-out forwards; /* 2 seconds duration, ease-out effect */
+	}
+	@keyframes tpSkillInLeft {
+	  0% {
+		  opacity: 0;
+		  transform: translateX(-300px); /* Start slightly to the left */
+	  }
+	  100% {
+		  opacity: 1;
+		  transform: translateX(0); /* End at original position */
+	  }
+  }
+  
+	.tpSkillInRight {
+	  opacity: 0; /* Start invisible */
+	  animation: tpSkillInRight 2s ease-out forwards; /* 2 seconds duration, ease-out effect */
+	}
+	@keyframes tpSkillInRight {
+	  0% {
+		  opacity: 0;
+		  transform: translateX(300px); /* Start slightly to the left */
+	  }
+	  100% {
+		  opacity: 1;
+		  transform: translateX(0); /* End at original position */
+	  }
+  }
+  
+	.tpSkillInUp {
+	  opacity: 0; /* Start invisible */
+	  animation: tpSkillInUp 2s ease-out forwards; /* 2 seconds duration, ease-out effect */
+	}
+	@keyframes tpSkillInUp {
+	  0% {
+		  opacity: 0;
+		  transform: translateY(100px); /* Start slightly to the left */
+	  }
+	  100% {
+		  opacity: 1;
+		  transform: translateY(0); /* End at original position */
+	  }
+  }
+  
+	.slideinup{
+	  -webkit-animation-name:slideinup;
+	  animation-name:slideinup
+  }
+  @keyframes slideinup {
+	  0% {
+		opacity: 0;
+		transform: translateY(100px);
+	  }
+	  100% {
+		transform: translateY(0);
+	  }
+	}
+	.slideinright{
+	  -webkit-animation-name:slideinright;
+	  animation-name:slideinright
+  }
+	@keyframes slideinright {
+	  0% {
+		opacity: 0;
+		transform: translateX(100px);
+	  }
+	  100% {
+		transform: translateX(0);
+	  }
+	}
+	.slideindown{
+	  -webkit-animation-name:slideindown;
+	  animation-name:slideindown
+  }
+	@keyframes slideindown {
+	  0% {
+		opacity: 0;
+		transform: translateY(-70px);
+	  }
+	  100% {
+		transform: translateY(0);
+	  }
+	}
+  
+  .slideinleft{
+	  -webkit-animation-name:slideinleft;
+	  animation-name:slideinleft
+  }
+	@keyframes slideinleft {
+	  0% {
+		opacity: 0;
+		transform: translateX(-70px);
+	  }
+	  100% {
+		transform: translateX(0);
+	  }
+	}
+	.slidebottomright{
+	  -webkit-animation-name:slidebottomright;
+	  animation-name:slidebottomright
+  }
+	@keyframes slidebottomright {
+	  0% {
+		opacity: 0;
+		transform: translateX(100px) translateY(100px);
+	  }
+	  100% {
+		transform: translateX(0) translateY(0);
+	  }
+	}
+	.slidetopleft{
+	  -webkit-animation-name:slidetopleft;
+	  animation-name:slidetopleft
+  }
+	@keyframes slidetopleft {
+	  0% {
+		opacity: 0;
+		transform: translateX(-100px) translateY(-100px);
+	  }
+	  100% {
+		transform: translateX(0) translateY(0);
+	  }
+	}
+	.rotate{
+	  -webkit-animation-name:rotate;
+	  animation-name:rotate
+  }
+	@keyframes rotate {
+	  from {
+		transform: rotate(0deg);
+	  }
+	  to {
+		transform: rotate(360deg);
+	  }
+	  0% {
+		border-right-color: transparent;
+		border-bottom-color: transparent;
+		border-top-color: transparent;
+		border-left-color: transparent;
+	  }
+	  75% {
+		border-top-color: #fff;
+		border-left-color: #fff;
+		border-right-color: #fff;
+		border-bottom-color: transparent;
+	  }
+	  100% {
+		border-right-color: transparent;
+		border-bottom-color: transparent;
+		border-top-color: transparent;
+		border-left-color: transparent;
+	  }
+	}
+	/*img-animation**********************/
+	.img-custom-anim-right {
+	  animation: img-anim-right 1.3s forwards cubic-bezier(0.645, 0.045, 0.355, 1) 0.4s;
+	  opacity: 0;
+	}
+	
+	@keyframes img-anim-right {
+	  0% {
+		transform: translateX(5%);
+		clip-path: inset(0 0 0 100%);
+		opacity: 0;
+	  }
+	  100% {
+		transform: translateX(0);
+		clip-path: inset(0 0 0 0);
+		opacity: 1;
+	  }
+	}
+	.img-custom-anim-left {
+	  animation: img-anim-left 1.3s forwards cubic-bezier(0.645, 0.045, 0.355, 1) 0.4s;
+	  opacity: 0;
+	}
+	
+	@keyframes img-anim-left {
+	  0% {
+		transform: translateX(-5%);
+		clip-path: inset(0 100% 0 0);
+		opacity: 0;
+	  }
+	  100% {
+		transform: translateX(0);
+		clip-path: inset(0 0 0 0);
+		opacity: 1;
+	  }
+	}
+	.img-custom-anim-top {
+	  animation: img-anim-top 1.3s forwards cubic-bezier(0.645, 0.045, 0.355, 1);
+	  opacity: 0;
+	}
+	
+	@keyframes img-anim-top {
+	  0% {
+		transform: translateY(-5%);
+		clip-path: inset(0 0 100% 0);
+		opacity: 0;
+	  }
+	  100% {
+		transform: translateY(0);
+		clip-path: inset(0 0 0 0);
+		opacity: 1;
+	  }
+	}
+	.img-custom-anim-bottom {
+	  animation: img-anim-bottom 1.3s forwards cubic-bezier(0.645, 0.045, 0.355, 1);
+	  opacity: 0;
+	}
+	
+	@keyframes img-anim-bottom {
+	  0% {
+		transform: translateY(5%);
+		clip-path: inset(0 0 100% 0);
+		opacity: 0;
+	  }
+	  100% {
+		transform: translateY(0);
+		clip-path: inset(0 0 0 0);
+		opacity: 1;
+	  }
+	}
+
+	

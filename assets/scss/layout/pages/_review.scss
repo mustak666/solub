@@ -1,0 +1,89 @@
+@use '../../utils' as *;
+
+
+
+.tp-review{
+	&-img{
+		& img {
+			border-radius: 30px;
+			box-shadow: 0 0 0 3px #fff;
+		}
+		&-1 {
+			margin-left: -14px;
+		}
+		&-2 {
+			margin-left: -14px;
+		}
+	}
+	&-wrap{
+		@media #{$lg,$md,$xs}{
+			margin-left: 0;
+		  }
+	}
+	&-title{
+		@media #{$md,$lg}{
+			margin-bottom: 30px;
+		  }
+		  @media #{$xs}{
+			margin-bottom: 30px;
+		  }
+		&-wrapper{
+			@media #{$md,$xs}{
+				margin-bottom: 30px;
+			  }
+		}
+	}
+	&-spacing{
+		@media #{$md}{
+			padding-top: 80px;
+			padding-bottom: 50px;
+		  }
+		@media #{$xs}{
+			padding-top: 60px;
+			padding-bottom: 0;
+		  }
+
+	}
+	&-box{
+		&-sec{
+			justify-content: end;
+			@media #{$md,$xs}{
+				justify-content: start;
+				margin-top: 10px;
+			}
+		}
+	}
+}
+.tpreview{
+	&__icon {
+		height: 90px;
+		width: 90px;
+		background: var(--tp-grey-color);
+		border-radius: 50%;
+		text-align: center;
+		color: var(--tp-theme-color);
+		line-height: 89px;
+		@media #{$xs}{
+		   width: 60px;
+		   height: 60px;
+		   line-height: 57px;
+		   margin-bottom: 15px;
+		   & svg{
+			width: 27px;
+		   }
+		}
+	}
+	&__title{
+		@media #{$xs}{
+			font-size: 22px;
+			margin-bottom: 13px;
+		  }
+	}
+	&__content{
+		& p{
+			@media #{$xs}{
+				font-size: 15px;
+			  }
+		}
+	}
+}

@@ -1,0 +1,48 @@
+@use '../../utils' as *;
+
+
+.tpfea{
+    @media #{$lg,$md,$xs}{
+        padding-left: 0;
+    }
+    &__icon {
+        flex: 0 0 auto;
+        width: 80px;
+        height: 80px;
+        line-height: 79px;
+        background: #FFFFFF;
+        box-shadow: 0px 0px 10px rgba(23, 22, 49, 0.1);
+        color: var(--tp-theme-color);
+        @include transition(.3s);
+        @media #{$md}{
+          width: 65px;
+          height: 65px;
+          line-height: 65px;
+          & svg{
+            width: 27px;
+          }
+        }
+        @media #{$xs}{
+          width: 60px;
+          height: 60px;
+          line-height: 59px;
+          & svg{
+            width: 24px;
+          }
+        }
+        &-sec{
+          width: 70px;
+          height: 70px;
+          line-height: 70px;
+        }
+    }
+    &.active{
+        & .tpfea__icon{
+            background-color: var(--tp-theme-color);
+            color: var(--tp-white);
+        }
+    }
+}
+
+
+

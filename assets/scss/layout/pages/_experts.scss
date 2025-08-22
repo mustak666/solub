@@ -1,0 +1,183 @@
+@use '../../utils' as *;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.tp-experts{
+	&-spacing{
+		@media #{$xs}{
+			padding-top: 45px;
+		}
+		&-trd{
+			@media #{$md}{
+				margin-bottom: 70px;
+			  }
+			@media #{$xs}{
+				padding-top: 55px;
+				margin-bottom: 60px;
+			  }
+		}
+	}
+	&-title{
+		&-wrapper{
+			@media #{$xs}{
+				margin-bottom: 25px;
+			}
+			& P{
+				& br{
+					@media #{$lg,$md,$xs}{
+					display: none;
+					 }
+				}
+				@media #{$xs}{
+					font-size: 15px;
+				}
+			}
+		}
+	}
+	&-thumb{
+		@media #{$md}{
+			margin-bottom: 50px;
+		  }
+		  @media #{$xs}{
+          margin-bottom: 30px;
+        }
+		&-badge{
+			width: 170px;
+			height: 170px;
+			border-radius: 10px;
+			padding: 18px 30px;
+			box-shadow: 0px 30px 50px rgba(3, 4, 28, 0.1);
+			position: absolute;
+			bottom: 68px;
+			right: -25px;
+			@media #{$lg}{
+               width: 135px;
+               height: 135px;
+			   padding: 10px 20px;
+             }
+			 @media #{$md}{
+				right: 20px;
+			  }
+			  @media #{$xs}{
+				width: 110px;
+				height: 110px;
+				padding: 16px 15px;
+				right: -13px;
+			}
+			@media #{$sm}{
+				right: 0;
+             }
+			&-title {
+				font-size: 80px;
+				margin-bottom: 3px;
+				@media #{$lg}{
+					font-size: 65px;
+				 }
+				 @media #{$xs}{
+					font-size: 40px;
+				}
+			}
+			& span {
+				color: rgba(255,255,255,.75);
+				line-height: 1.1;
+				display: block;
+				@media #{$xs}{
+					font-size: 16px;
+				}
+			}
+		}
+	}
+	&-list{
+		@media #{$xs}{
+			&-item{
+				margin-bottom: 10px;
+			}
+		}
+		&-icon {
+			height: 60px;
+			width: 60px;
+			background: #EBF3ED;
+			border-radius: 50%;
+			text-align: center;
+			line-height: 58px;
+			color: var(--tp-theme-color);
+			@include transition(.3s);
+			@media #{$xs}{
+				margin-right: 15px;
+				height: 45px;
+				width: 45px;
+				line-height: 45px;
+				& svg{
+					width: 18px;
+				}
+			}
+			&-black{
+				background-color: #2C302E;
+				color: var(--tp-theme-color);
+			}
+		}
+		&-title{
+			@media #{$xs}{
+				font-size: 18px;
+			}
+		}
+		&-item{
+			&:hover{
+				& .tp-experts-list-icon{
+					background-color: var(--tp-theme-color);
+					color: var(--tp-white);
+				}
+			}
+		}
+	}
+	&-shape {
+		bottom: 0;
+		left: -54px;
+		z-index: -1;
+		& img{
+			@media #{$xxlm}{
+				max-width: 80%;
+			}
+			@media #{$xl,$lg}{
+				max-width: 70%;
+			}
+			@media #{$lg}{
+				max-width: 60%;
+			}
+		}
+		&-2{
+			right: 0;
+			bottom: 0;
+			@media #{$xxlm,$xl}{
+				max-width: 20%;
+			}
+		}
+	}
+	&-wrapper{
+		@media #{$lg}{
+			margin-left: 40px;
+		 }
+		@media #{$md,$xs}{
+			margin-left: 0;
+		 }
+	}
+	&-top{
+		&-img{
+			@media #{$xs}{
+				margin-bottom: 30px;
+			}
+		}
+	}
+}
+

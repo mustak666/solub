@@ -1,0 +1,79 @@
+@use '../utils' as *;
+
+
+.tp-breadcam{
+    &-title{
+        font-size: 60px;
+        color: #000;
+        letter-spacing: -3%;
+        &-white{
+            color: var(--tp-white);
+        }
+        @media #{$xs}{
+          font-size: 40px;
+          margin-bottom: 15px;
+        }
+    }
+    &-list{
+        & a {
+            font-weight: 500;
+            letter-spacing: -2%;
+            font-family: var(--tp-fonts-heading);
+            line-height: 1;
+            &:hover{
+                color: var(--tp-theme-color);
+            }
+        }
+        &-white{
+            & a{
+                color: var(--tp-white);
+            }
+        }
+    }
+    &-separator {
+        width: 7px;
+        height: 1.5px;
+        display: inline-block;
+        background-color: var(--tp-theme-color);
+        margin: 0 5px;
+        &-white{
+            background-color: var(--tp-white);
+        }
+    }
+    &-spacing{
+        padding: 192px 0;
+        @media #{$lg}{
+            padding:150px 0;
+        }
+        @media #{$md}{
+            padding:130px 0;
+        }
+        @media #{$xs}{
+            padding :90px 0;
+        }
+    }
+    &-linear{
+        z-index: 1;
+        position: relative; 
+        @include linear-bg(){
+            background: linear-gradient(90deg, rgba(4, 26, 11, 0.65) 15.55%, rgba(4, 26, 11, 0) 100%);
+        }
+        &-sec{
+            z-index: 1;
+            @include linear-bg(){
+                background: linear-gradient(90deg, rgba(255, 255, 255, 0.8) 34%, rgba(4, 26, 11, 0) 100%);width: 100%;
+            }
+        }
+    }
+}
+
+.tp-breadcam-pbg{
+    z-index: 1;
+    @include linear-bg(){
+        background: linear-gradient(90deg, rgba(4, 26, 11, 0.65) 15.55%, rgba(4, 26, 11, 0) 100%)
+    }
+}
+
+
+
+

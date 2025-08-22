@@ -1,0 +1,87 @@
+@use '../utils' as *;
+
+#button {
+  background-color: var(--tp-theme-color);
+  width: 64px;
+  height: 64px;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  transition: background-color 0.3s, opacity 0.5s, visibility 0.5s;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 1000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  @media #{$xs,$md}{
+    width: 45px;
+    height: 45px;
+    right: 20px;
+    bottom: 20px;
+    font-size: 15px;
+ }
+  @media #{$lg}{
+    width: 55px;
+    height: 55px;
+    font-size: 18px;
+ }
+  @include transition(.4s);
+    & i{
+        color: var(--tp-white);
+    }
+    & .arrow-up {
+      position: absolute;
+      @include transition(.4s);
+      
+    }
+    & .arrow-active {
+      transform: translateY(50px);
+      @include transition(.4s);
+
+    }
+    &:hover{
+      cursor: pointer;
+      & .arrow-up {
+       transform: translateY(-50px);
+      }
+      & .arrow-active {
+       transform: translateY(0);
+      }
+    }
+  }
+
+  #button.show {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  /* Styles for the content section */
+  
+  .content {
+    width: 77%;
+    margin: 50px auto;
+    font-family: 'Merriweather', serif;
+    font-size: 17px;
+    color: #6c767a;
+    line-height: 1.9;
+  }
+  @media (min-width: 500px) {
+    .content {
+      width: 43%;
+    }
+    #button {
+      margin: 30px;
+    }
+  }
+  .content h1 {
+    margin-bottom: -10px;
+    color: #03a9f4;
+    line-height: 1.5;
+  }
+  .content h3 {
+    font-style: italic;
+    color: #96a2a7;
+  }

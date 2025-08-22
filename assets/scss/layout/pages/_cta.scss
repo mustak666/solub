@@ -1,0 +1,105 @@
+@use '../../utils' as *;
+
+.tp-cta{
+    &-title {
+        font-size: 36px;
+        margin-bottom: 0;
+        @media #{$xs}{
+            font-size: 25px;
+            margin-bottom: 15px;
+          }
+          &-inner{
+            @media #{$xs}{
+                font-size: 27px;
+             }  
+          }
+    }
+    &-link{
+        justify-content: end;
+        @media #{$md}{
+            justify-content: center;
+            padding-top: 20px;
+          }
+        @media #{$xs}{
+            flex-direction: column-reverse;
+           align-items: start;
+          }
+        & span{
+            @media #{$xs}{
+                margin-bottom: 15px;
+                margin-left: 0;
+              }
+            & svg{
+                transform: translateY(-1px);
+            }
+        }
+        &-inner{
+            @media #{$xs}{
+                justify-content: center;
+                margin-top: 20px;
+             }  
+        }
+    }
+    &-text{
+        @media #{$md}{
+            text-align: center;
+          }
+    }
+    &-bg {
+        padding: 39px 56px;
+        border-radius: 10px;
+        @media #{$xs}{
+            padding: 25px;
+          }
+          &-sec {
+            padding: 80px 104px;
+            border-radius: 30px;
+            @media #{$md}{
+                padding: 60px 50px;
+            }
+            @media #{$xs}{
+                padding: 30px 25px;
+                text-align: center;
+             }  
+        }
+    }
+    &-down {
+        margin-bottom: -71px;
+        position: relative;
+        @media #{$xs}{
+            margin-bottom: -101px;
+        }
+        @media #{$sm}{
+            margin-bottom: -70px;
+        }
+        &-sec{
+            margin-bottom: -140px;
+            position: relative;
+            @media #{$md}{
+               margin-bottom: -101px;
+              }
+        }
+    }
+    &-star{
+        &-top {
+            top: 0;
+            left: 0;
+            z-index: -1;
+            @media #{$lg}{
+                left: -100px;
+             }
+            @media #{$md}{
+                left: -260px;
+             }
+        }
+        &-bottom {
+            right: 0;
+            top: 0;
+            z-index: -1;
+            @media #{$lg}{
+                right: -100px;
+             }
+        }
+    }
+}
+

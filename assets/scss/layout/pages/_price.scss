@@ -1,0 +1,328 @@
+@use '../../utils' as *;
+
+
+
+
+
+
+.tp-pricing{
+    @media #{$xs}{
+      margin-bottom: 15px ;
+       }
+    &-pretitle{
+        @media #{$md}{
+            font-size: 17px;
+          }
+    }
+    &-title{
+        @media #{$md}{
+           font-size: 36px;
+         }
+         &-wrapper{
+            @media #{$xs}{
+               margin-bottom: 20px;
+               }
+         }
+    }
+    &-price {
+        font-size: 46px;
+        margin: 0;
+        @media #{$md,$sm}{
+            font-size: 35px;
+          }
+        & span{
+            font-size: 20px;
+            display: inline-block;
+            letter-spacing: 0;
+            margin-left: -6px;
+            @media #{$md}{
+                font-size: 15px;
+             }
+        }
+    }
+    &-list{
+        @media #{$xs}{
+           display: inline-block;
+          }
+        & ul{
+            @media #{$md}{
+               margin-right: 10px;
+               &:last-child{
+                margin-right: 0;
+               }
+              }
+              @media #{$xs}{
+                margin: 0;
+                margin-bottom: 15px;
+               }
+              @media #{$sm}{
+                margin: 0;
+                margin-bottom: 0;
+               }
+            & li {
+                color: rgba(248, 248, 248, 0.70);
+                font-size: 15px;
+                font-weight: 500;
+                margin-bottom: 9px;
+                @media #{$md}{
+                    font-size: 14px;
+                  }
+                @media #{$sm}{
+                    margin-bottom: 0;
+                  }
+                &:last-child{
+                    margin-bottom: 0;
+                }
+                & svg{
+                    transform: translateY(-2px);
+                    margin-right: 3px;
+                }
+            }
+        }
+    }
+    &-box {
+        width: 67%;
+        @media #{$lg,$md}{
+           width: 74%;
+          }
+        @media #{$xs}{
+           width: 100%;
+           display: inline-block;
+          }
+        @media #{$sm}{
+           width: 67%;
+           display: flex;
+          }
+    }
+    &-item {
+        padding: 46px 57px;
+      filter: drop-shadow(0px 30px 50px rgba(1, 6, 20, 0.12));
+        backdrop-filter: blur(10px);
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.028) 0%, rgba(255, 255, 255, 0) 100%);
+        @media #{$md,$xs}{
+            padding: 30px 20px;
+          }
+        @media #{$xs}{
+           display: inline-block;
+           width: 100%;
+          }
+        @media #{$sm}{
+           display:flex;
+          }
+    }
+    &-item{
+        &.active{
+            & .tp-pricing-link{
+                & .tp-btn-border-primary{
+                    background-color: var(--tp-theme-color);
+                    border-color: transparent;
+                }
+            }
+        }
+    }
+    &-spacing{
+        @media #{$md}{
+           padding-top: 80px;
+           padding-bottom: 60px;
+        }
+        @media #{$xs}{
+           padding-top: 60px;
+           padding-bottom: 30px;
+           }
+    }
+    &-tap{
+        @media #{$xs}{
+            text-align: start;
+          }
+        &-main {
+            font-size: 16px;
+            color: var(--tp-white);
+            line-height: 1;
+            margin: 0;
+            @include inline-flex-2();
+            & svg{
+                transform: translateY(5px);
+                margin: 0 14px;
+            }
+        }
+    }
+}
+
+
+.tp-company-benifits{
+  &-spacing{
+    @media #{$lg,$md}{
+      padding-top: 50px;
+    }
+    @media #{$xs}{
+     padding-top: 40px;
+   }
+  }
+  &-content{
+    & p {
+      color: var(--tp-white);
+      opacity: .65;
+      line-height: 1.8;
+    }
+    
+  }
+  &-title{
+    line-height: 1.1;
+  }
+  &-progress{
+    & .progress{
+      background-color: #393C3A;
+    }
+
+    }
+    &-wrap {
+      border-radius: 10px 0 0 10px;
+      padding: 164px 95px;
+      min-width: 1030px;
+      @media #{$xxlm}{
+        min-width: 850px;
+        padding: 125px 90px;
+      }
+      @media #{$xl}{
+        min-width: 750px;
+        padding: 90px;
+      }
+      @media #{$lg}{
+        min-width: 600px;
+        padding: 60px;
+      }
+      @media #{$md,$xs}{
+        min-width: inherit;
+         width: 100%;
+         border-radius: 0;
+         padding: 50px 60px;
+      }
+      @media #{$xs}{
+         padding: 30px 20px;
+      }
+      @media #{$sm}{
+         padding: 55px 45px;
+      }
+    }
+    &-right {
+      position: absolute;
+      right: 0;
+      bottom: -160px;
+      @media #{$lg}{
+       bottom: -110px;
+      }
+      @media #{$md,$xs}{
+       position: unset;
+      }
+    }
+    &-thumb{
+      & img{
+        border-radius: 0 10px 0 10px;
+        @media #{$xxlm,$xl}{
+         max-width: 85%;
+        }
+        @media #{$lg}{
+         max-width: 75%;
+        }
+        @media #{$md,$xs}{
+        border-radius: 0;
+        }
+      }
+    }
+}
+
+
+.custom-column {
+	width: 75%;
+  @media #{$xxlm,$xl,$lg,$xs}{
+    width: 100%;
+  }
+}
+.tpprice {
+	background: #ffffff;
+	border-radius: 15px;
+	padding: 46px 47px;
+  box-shadow: 0px 6px 60px -10px rgba(29, 51, 51, 0.2);
+  @media #{$xl}{
+    padding: 45px 33px;
+  }
+  @media #{$lg}{
+    padding: 30px 20px;
+  }
+  @media #{$md}{
+    padding: 35px;
+  }
+  @media #{$xs}{
+    padding: 35px 30px;
+  }
+  
+  &__title {
+    font-size: 47px;
+    & samp{
+      font-size: 18px;
+      margin-left: -8px;
+    }
+  }
+  &__list{
+    & ul{
+      & li{
+        font-weight: 500;
+        line-height: 1;
+        margin-bottom: 18px;
+        & svg{
+          transform: translateY(-1.5px);
+          margin-right: 10px;
+        }
+        &.disable{
+          color:#868D98 ;
+          opacity: .55;
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+  &__inner{
+    border: 1px solid rgba(31, 34, 32, 0.1);
+     border-radius: 15px;
+     box-shadow: none;
+     @include transition(.3s);
+     &.active{
+      border-color: transparent;
+      box-shadow: 0px 6px 60px -10px rgba(29, 51, 51, 0.2);
+      & .tpprice__link{
+        & .tp-btn-grey{
+          background-color: var(--tp-theme-color);
+          color: var(--tp-white); 
+        }
+      }
+     }
+  }
+}
+
+.tp-price{
+  &-spacing{
+    @media #{$md}{
+     padding-bottom: 70px;
+    }
+    @media #{$xs}{
+      padding-top: 60px;
+      padding-bottom: 30px;
+    }
+  }
+  &-title{
+    &-wrapper{
+      @media #{$xs}{
+        margin-bottom: 0;
+      }
+    }
+  }
+  &-img{
+    @media #{$xs}{
+     padding-top: 30px;
+    }
+  }
+}
+
+
+
+

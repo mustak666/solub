@@ -1,0 +1,4 @@
+sass --watch "C:\Users\mustak ahmmed rion\OneDrive\Desktop\solub-project\assets\scss\main.scss":"C:\Users\mustak ahmmed rion\OneDrive\Desktop\solub-project\assets\css\style.css"
+
+
+	

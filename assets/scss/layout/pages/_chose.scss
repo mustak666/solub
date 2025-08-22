@@ -1,0 +1,41 @@
+@use '../../utils' as *;
+
+
+.tp-chose{
+    &-thumb{
+        background-size: cover;
+        background-position: center;
+        & img {
+            margin-right: -60px;
+            @media #{$xl,$lg}{
+               max-width: 85%;
+              }
+            @media #{$md,$xs}{
+               max-width: 40%;
+            }
+            @media #{$xs}{
+                margin-right: 0;
+              }
+        }
+    }
+    &-wrap{
+        @media #{$lg}{
+            padding-left: 35px;
+        }
+        @media #{$md}{
+            padding-left: 35px;
+            padding-top: 30px;
+        }
+        @media #{$xs}{
+            padding-left: 20px;
+            padding-top: 30px;
+        }
+    }
+    &-content{
+        &-wrapper{
+            @media #{$lg}{
+              margin-bottom: 0;
+            }
+        }
+    }
+}

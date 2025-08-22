@@ -1,0 +1,602 @@
+@use '../../utils' as *;
+
+.tp-hero{
+    &-area{
+        background-size: cover;
+        background-position: center;
+    }
+    &-bg{
+        background-size: cover;
+        background-position: center;
+    }
+    &-spacing{
+        padding-top: 288px;
+        @media #{$lg}{
+            padding-top: 240px;
+          }
+        @media #{$md}{
+            padding-top: 150px;
+          }
+          @media #{$xs}{
+            padding-top: 120px;
+          }
+          &-short{
+            padding-top: 233px;
+            padding-bottom: 248px;
+            @media #{$md}{
+              padding-top: 150px;
+              padding-bottom: 170px;
+            }
+            @media #{$xs}{
+              padding-top: 80px;
+              padding-bottom: 210px;
+            }
+            @media #{$sm}{
+              padding-bottom: 330px;
+            }
+          }
+          &-long{
+            padding-top: 236px;
+            @media #{$xl}{
+             padding-top: 190px;
+            }
+            @media #{$lg}{
+             padding-top: 160px;
+            }
+            @media #{$md}{
+             padding-top: 160px;
+            }
+            @media #{$xs}{
+             padding-top: 90px;
+            }
+            &-sm{
+              @media #{$xs}{
+                padding-top: 120px;
+               }
+            }
+          }
+
+    }
+    &-bp{
+        padding-bottom: 221px;
+        @media #{$xs}{
+          padding-bottom: 80px;
+        }
+        &-sec{
+          @media #{$xs}{
+            padding-bottom: 190px;
+            padding-top: 150px;
+          }
+        }
+    }
+    &-subtitle {
+        letter-spacing: 2%;
+        border-bottom: 1px solid #fff;
+        display: inline-block;
+        padding-bottom: 3px;
+        @media #{$md,$xs}{
+            font-size: 15px;
+          }
+        @media #{$xs}{
+           margin-bottom: 10px;
+          }
+    }
+    &-title{
+        font-size: 90px;
+        font-weight: 700;
+        letter-spacing: -3%;
+        color: var(--tp-white);
+        @media #{$lg,$md}{
+           font-size: 70px;
+         }
+        @media #{$xs}{
+           font-size: 41px;
+           & br{
+            display: none;
+           }
+         }
+         &-black{
+          font-size: 80px;
+          line-height: 1.03;
+          letter-spacing: 4%;
+          @media #{$md}{
+           font-size: 60px;
+          }
+          @media #{$xs}{
+            font-size: 34px;
+          }
+          @media #{$sm}{
+            font-size: 50px;
+          }
+          &-larg{
+            letter-spacing: -4%;
+            line-height: .95;
+            @media #{$lg}{
+              font-size: 80px;
+            }
+          }
+         }
+         &-long{
+          @media #{$xs}{
+            font-size: 48px;
+          }
+          @media #{$sm}{
+            font-size: 66px;
+          }
+         }
+    }
+    &-overlay{
+        z-index: 1;
+        &::before{
+            position: absolute;
+            content: "";
+            background: rgba(20, 24, 32, 0.55);
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+    }
+    &-play {
+        width: 60px;
+        height: 60px;
+        display: inline-block;
+        background: var(--tp-white);
+        border-radius: 50%;
+        text-align: center;
+        line-height: 58px;
+        &-theme {
+          background: var(--tp-theme-color);
+          color: var(--tp-white);
+        }
+    }
+    &-info {
+        width: 400px;
+        position: absolute;
+        bottom: 0;
+        right: -90px;
+        @media #{$xl}{
+            width: 370px;
+            right: -34px;
+        }
+        @media #{$lg}{
+           right: -20px;
+           width: 350px;
+          }
+        @media #{$md}{
+           right: -29px;
+           width: 360px;
+          }
+          @media #{$xs}{
+            width: 310px;
+            right: 9px;
+            position: inherit;
+          }
+          @media #{$sm}{
+          right: -45%;
+          }
+    }
+    &-des {
+        padding: 46px 30px;
+        border-radius: 10px 10px 0 0;
+        @media #{$xl}{
+           padding: 36px 30px;
+        }
+        @media #{$lg}{
+            padding: 26px 30px;
+          }
+        @media #{$md}{
+            padding: 24px 30px;
+          }
+          @media #{$xs}{
+           padding: 20px 15px;
+          }
+          &-text {
+            line-height: 1.2;
+            @media #{$md,$xs}{
+                font-size: 20px;
+              }
+        }
+        &-white {
+          font-family: var(--tp-fonts-heading);
+          line-height: 1.7;
+          opacity: .65;
+          & br{
+            @media #{$xs}{
+              display: none;
+             }
+          }
+        }
+    }
+    &-content{
+      @media #{$xs}{
+        margin-bottom: 30px;
+      }
+        & span{
+            line-height: 1;
+            color: rgb(255,255,255,75%);
+        }
+        & img{
+          @media #{$xs}{
+           max-width: 15%;
+           margin-bottom: 10px;
+          }
+        }
+        &-white{
+          @media #{$lg,$md}{
+            margin-bottom: 60px;
+          }
+        }
+    }
+    &-clint {
+        padding: 30px 28px;
+        @media #{$xl}{
+           padding: 20px 28px;
+        }
+        @media #{$lg}{
+            padding: 10px 28px;
+          }
+        @media #{$md}{
+            padding: 15px 28px;
+          }
+        @media #{$xs}{
+            padding: 11px 20px;
+          }
+          
+        &-title {
+            font-size: 40px;
+            letter-spacing: -4%;
+            @media #{$lg}{
+                font-size: 35px;
+              }
+              @media #{$md,$xs}{
+                font-size: 30px;
+                margin-bottom: 5px;
+              }
+        }
+        &-icon {
+            width: 80px;
+            height: 80px;
+            background: #2B8740;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 77px;
+            @media #{$md,$xs}{
+              width: 65px;
+              height: 65px;
+              line-height: 64px;
+            }
+            & svg{
+                @media #{$md,$xs}{
+                    width: 30px;
+                  }
+            }
+        }
+    }
+    &-link{ 
+      @media #{$xs}{
+        flex-wrap: wrap;
+        & .tp-btn{
+          margin-bottom: 10px;
+        }
+      }
+      & a{
+        font-family: var(--tp-fonts-heading);
+      }
+      &-fort{
+        @media #{$md,$xs}{
+         padding-left: 20px;
+        }
+      }
+    }
+    &-video{
+      @media #{$xs}{
+       padding-bottom: 10px;
+      }
+      @media #{$sm}{
+        padding-top: 0;
+        }
+        &-black{
+          @media #{$xs}{
+            padding-top: 0;
+            } 
+        }
+        &-wrapper{
+          @media #{$xs}{
+           text-align: center;
+           }
+          @media #{$sm}{
+           text-align: start;
+           }
+        }
+    }
+    &-solar {
+      top: -95px;
+      right: -19%;
+      @media #{$xl,$lg}{
+        top: 60px;
+    }
+      @media #{$md}{
+        top: 22%;
+        right: -47%;
+    }
+    @media #{$xs}{
+      right: 0;
+      top: 86%;
+  }
+    @media #{$sm}{
+      top: 65%;
+  }
+      & img{
+        @media #{$xl,$lg}{
+        max-width: 85%;
+      }
+        @media #{$md}{
+        max-width: 65%;
+      }
+      }
+      &-long{
+        margin: 0 -45px;
+        @media #{$xl}{
+         margin: 0 -15px;
+       }
+        @media #{$lg,$md,$xs}{
+         margin: 0;
+       }
+        & img{
+          mix-blend-mode: luminosity;
+        }
+      }
+    }
+    &-liner{
+      &-bg{
+        &::before{
+          position: absolute;
+          content: "";
+          background: linear-gradient(90deg, rgba(10, 16, 39, 0.8) 30%, rgba(31, 34, 32, 0.1) 100%);
+          width: 100%;
+          height: 100%;
+          left: 0;
+          bottom: 0;
+        }
+      }
+    }
+    &-skill {
+      background-color: var(--tp-grey-color);
+      position: absolute;
+      width: 39.5%;
+      bottom: 0;
+      right: 0;
+      padding: 55px 45px;
+      padding-right: 63px;
+      border-radius: 10px 0 0 0;
+      @media #{$xxlm}{
+         width: 49%;
+       }
+      @media #{$lg,$md}{
+       padding: 35px 20px;
+       }
+      @media #{$xs}{
+      width: 100%;
+      padding: 25px 20px;
+       }
+      @media #{$sm}{
+      width: auto;
+      }
+      &-progress{
+        text-align: end;
+        @media #{$xl,$lg,$md,$xs}{
+          margin-right: 0;
+         }
+        & .progress {
+          height: 1px;
+          overflow: inherit;
+          display: flex;
+          align-items: end;
+          background-color: #DAE8DD;
+          &-bar{
+            height: 4px;
+            overflow: inherit;
+            background-color: var(--tp-heading-color);
+          }
+          & label {
+            display: block;
+            text-align: end;
+            line-height: 1;
+          }
+        }
+        &-white{
+          margin-left: -35px;
+          margin-right: 35px;
+          @media #{$md}{
+            margin-right: 0;
+            }
+          @media #{$xs}{
+            margin: 0;
+            margin-left: 20px;
+            }
+          & .progress {
+            background-color: #fff;
+            &-bar{
+              background-color: var(--tp-primary-color);
+            }
+          }
+        }
+      }
+      &-title{
+        margin: 0;
+        @media #{$xl}{
+         font-size: 23px;
+        }
+        @media #{$md,$xs}{
+         margin-bottom: 10px;
+        }
+        &-sec{
+          @media #{$xs}{
+            padding-left: 20px;
+            margin-top: 20px;
+           }
+        }
+      }
+    }
+    &-shape{
+      &-circle {
+        bottom: 0;
+        left: 0;
+        @media #{$xs}{
+          bottom: 40px;
+         }
+      }
+    }
+    &-wrapper{
+      &-sm{
+        margin-bottom: 40px;
+      }
+    }
+    &-linear{
+      &-bg{
+        min-height: 820px;
+        @media #{$xs}{
+         min-height: 737px;
+        }
+        &::before{
+          position: absolute;
+          content: "";
+          background: linear-gradient(180deg, #8DFFA8 -1.1%, rgba(157, 255, 180, 0) 98.9%);
+          width: 100%;
+          height: 100%;
+          top: 0;
+          left: 0;
+        }
+      }
+    }
+    &-comunity {
+      min-height: 566px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 10px;
+      box-shadow: 0px 10px 80px -10px #C7D7CB;
+      z-index: 1;
+      @media #{$xs}{
+        min-height: 445px;
+        margin-top: 50px;
+       }
+      &::before{
+        position: absolute;
+        content: "";
+        background: linear-gradient(180deg, rgba(31, 34, 32, 0) 30.39%, rgba(15, 43, 24, 0.8) 73.54%);
+        width: 100%;
+        height: 100%;
+        bottom: 0;
+        left: 0;
+        z-index: -1;
+        border-radius: 10px;
+      }
+      &-shape {
+        top: 75px;
+        left: -43px;
+      }
+      &-xs{
+        @media #{$xs}{
+           margin-bottom: 35px;
+         }
+      }
+    }
+    &-review{
+      &-img{
+        @media #{$xs}{
+          margin-right: 0;
+         }
+        & img {
+          box-shadow: 0 0 0 3px #B1FFC3;
+        }
+      }
+      &-deg{
+        &-title {
+          font-size: 36px;
+          margin-bottom: 5px;
+        }
+        & span {
+          color: #555555;
+        }
+      }
+
+    }
+    &-tarbain {
+      right: -55px;
+      bottom: 0;
+      z-index: 2;
+      @media #{$xxlm}{
+        right: -155px;
+       }
+    }
+    &-scroll {
+      position: absolute;
+      bottom: 99px;
+      transform: rotate(-90deg);
+      left: 8%;
+      @media #{$xl}{
+       left: -1%;
+       }
+      & a{
+        font-size: 13px;
+        text-transform: uppercase;
+        font-weight: 500;
+        display: inline-block;
+      }
+      & svg {
+        transform: rotate(90deg) translateY(124px) translateX(-1px);
+      }
+    }
+}
+
+
+
+
+.tp-hero-more-content {
+	padding: 36px 38px;
+	border-radius: 10px 10px 0 0;
+  @media #{$xl,$lg}{
+    margin-right: 70px;
+   }
+   @media #{$xs}{
+   padding: 30px 20px;
+  }
+  & a{
+    @include inline-flex-2();
+   & span {
+      display: inline-block;
+      width: 15px;
+      height: 1px;
+      background: #fff;
+      margin-right: 9px;
+    }
+    &:hover{
+      & span{
+        background: none;
+      }
+    }
+  }
+  &-sec{
+    @media #{$xl,$lg}{
+        margin-right: 0;
+     }
+     & p{
+        @media #{$xs}{
+        font-size: 15px;
+        & br{
+          display: none;
+        }
+
+      }
+        @media #{$xs}{
+        font-size: 17px;
+      }
+     }
+  }
+}
+
+
+
+

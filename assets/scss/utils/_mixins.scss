@@ -1,0 +1,81 @@
+// @use "sass:selector";
+
+// tp-root
+@mixin tp-root($child) {
+    @at-root #{selector.unify(&, $child)} {
+      @content;
+    }
+}
+
+// // placeholder input
+@mixin tp-placeholder {
+    &::-webkit-input-placeholder {
+        @content;
+    }
+    &:-moz-placeholder {
+        @content;
+    }
+    &::-moz-placeholder {
+        @content;
+    }
+    &:-ms-input-placeholder {
+        @content;
+    }
+}
+
+// transition
+@mixin transition($args) { 
+    -webkit-transition: $args; 
+    -moz-transition: $args; 
+    -ms-transition: $args; 
+    -o-transition: $args; 
+    transition: $args; 
+  }
+
+// transform
+@mixin transform($transforms) {
+    -moz-transform: $transforms;
+    -o-transform: $transforms;
+    -ms-transform: $transforms;
+    -webkit-transform: $transforms;
+    transform: $transforms;
+}
+
+// Flexbox display
+@mixin flexbox() {
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+} 
+// Flexbox 3
+@mixin flex-3() {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+} 
+// Flexbox 3
+@mixin flex-center() {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
+// inline-flex-2
+@mixin inline-flex-2() {
+    display: inline-flex;
+    align-items: center;
+} 
+
+@mixin linear-bg(){
+    &::before{
+        position: absolute;
+        content: "";
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        @content;
+    }
+}

@@ -1,0 +1,138 @@
+@use '../../utils' as *;
+
+
+
+
+
+
+.tpltproject{
+    &__wrap {
+        bottom: 50px;
+        left: 60px;
+        @media #{$xs}{
+           bottom: 5px;
+           left: 10px;
+        }
+        @media #{$sm}{
+         bottom: 30px;
+         left: 30px;
+        }
+    }
+    &__thumb {
+        border-radius: 10px;
+        &::before{
+            position: absolute;
+            content: "";
+            background: linear-gradient(180deg, rgba(31, 34, 32, 0) 30.39%, rgba(31, 34, 32, 0.8) 73.54%);
+            width: 100%;
+            height: 100%;
+            left: 0;
+            bottom: 0;
+        }
+    
+    }
+    &__content{
+        @media #{$xs}{
+           margin-bottom: 5px;
+        }
+       & p {
+            color: var(--tp-white);
+            opacity: .65;
+            @media #{$xs}{
+                margin-bottom: 0;
+                font-size: 15px;
+             }
+        }
+    }
+    &__title{
+        @media #{$xs}{
+          font-size: 20px;
+         }
+    }
+    &__arrow {
+        border-color: transparent;
+        background: var(--tp-primary-color);
+        
+    }
+    &__link{
+        & a {
+            color: var(--tp-white);
+            font-weight: 600;
+            font-family: var(--tp-fonts-heading);
+            margin-right: 8px;
+        
+    }}
+    
+}
+
+
+
+
+
+
+
+
+.tp-nav{
+    @media #{$md,$xs}{
+        margin: 0;
+        margin-bottom: 20px;
+       }
+    &-link{
+        width: 100%;
+        text-align: start;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--tp-pr-color);
+        letter-spacing: -2%;
+        font-family: var(--tp-fonts-heading);
+        line-height: 1;
+        padding: 22px 29px;
+        padding-top: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 10px rgba(3, 4, 28, 0.06);
+        @media #{$xs}{
+            font-size: 14px;
+            padding: 13px 10px;
+            padding-top: 8px;
+           }
+        &.active{
+            background-color: var(--tp-theme-color);
+            color: var(--tp-white);
+        }
+    }
+    &-item{
+        display: block;
+        width: 100%;
+        margin-bottom: 15px;
+        @media #{$md}{
+          width: inherit;
+          padding-right: 10px;
+         }
+        @media #{$xs}{
+          width: inherit;
+         }
+        &:last-child{
+            margin-bottom: 0;
+        }
+    }
+}
+
+.tp-tab-content{
+    margin-left: -26px;
+    @media #{$lg}{
+        margin-left: -60px;
+     }
+    @media #{$md,$xs}{
+        margin: 0;
+     }
+}
+
+.tp-letest-project-spacing{
+    @media #{$md}{
+       padding-top: 90px;
+     }
+     @media #{$xs}{
+        padding-top: 60px;
+        padding-bottom: 30px;
+     }
+}

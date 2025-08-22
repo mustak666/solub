@@ -1,0 +1,183 @@
+@use '../utils' as *;
+
+
+.tp-btn{
+    background-color: var(--tp-theme-color);
+    color: var(--tp-white);
+    font-weight: 600;
+    line-height: 1;
+    font-family: var(--tp-fonts-heading);
+    padding: 23px 40px;
+    padding-top: 21px;
+    display: inline-block;
+    border-radius: 10px;
+    @media #{$md}{
+       padding: 18px 29px;
+       padding-top: 19px;
+    }
+    @media #{$xs}{
+        font-size: 15px;
+        padding: 17px 25px;
+        padding-top: 16px;
+      }
+    &:hover{
+        box-shadow: 0px 10px 14px rgba(10, 18, 112, 0.14);
+        background-color: var(--tp-primary-color);
+        color: var(--tp-white);
+    }
+    &-short {
+        padding: 11px 22.3px;
+        padding-top: 9px;
+        border: 2px solid transparent;
+        border-radius: 6px;
+        &:hover{
+            background-color: var(--tp-primary-color);
+        }
+        &-icon {
+            padding: 19px 26.6px;
+            @include inline-flex-2();
+            @media #{$lg}{
+                font-size: 15px;
+                padding: 14px 18px;
+            }
+            @media #{$md}{
+                font-size: 14px;
+                padding: 15px 16px;
+            }
+            & svg{
+                margin-right: 6px;
+            }
+            &-primary{
+                background-color: var(--tp-primary-color);
+            }
+            &-sec{
+                background-color: var(--tp-primary-color);
+                padding: 15px 26.6px;
+                @media #{$md}{
+                    font-size: 14px;
+                    padding: 15px 16px;
+                    & svg{
+                        width: 19px;
+                    }
+                }
+            }
+            &-white {
+                background: #fff;
+                color: var(--tp-heading-color);
+                font-size: 18px;
+                display: inline-block;
+                padding: 16px 20px;
+                border-radius: 5px;
+                @media #{$lg}{
+                    font-size: 17px;
+                }
+                @media #{$xs}{
+                    font-size: 15px;
+                }
+                & svg{
+                    transform: translateY(-1px);
+                    color: var(--tp-theme-color);
+                    @include transition(.3s);
+                }
+                &:hover{
+                    & svg{
+                        color: var(--tp-white);
+                    }
+                }
+            }
+    }
+}
+&-primary{
+    background-color: var(--tp-primary-color);
+    &:hover{
+      background-color: var(--tp-theme-color);      
+    }  
+    &-short {
+        background-color: var(--tp-primary-color);
+        padding: 18px 30px;
+    }
+    &-inner {
+        background-color: var(--tp-primary-color);
+        padding: 23px 23px;
+    }
+}
+&-border {
+    background: none;
+    border: 1px solid var(--tp-grey-color);
+    color: var(--tp-theme-color);
+    border-radius: 10px;
+    padding: 16px 36px;
+    @media #{$md}{
+        padding: 15px 28px;
+     }
+    &:hover{
+        border-color: transparent;
+    }
+    &-primary {
+        background: none;
+        border: 1px solid var(--tp-theme-color);
+        &:hover{
+            background-color: var(--tp-theme-color);
+            border-color: transparent;
+        }
+    }
+    &-orange{
+        color: var(--tp-primary-color);
+        border-color: #2C302E;
+    }
+}
+&-submit {
+	padding: 17px 40px;
+    @media #{$xs}{
+       padding: 15px 25px;
+     }
+}
+&-small {
+	background: var(--tp-grey-color);
+	color: var(--tp-heading-color);
+	padding: 12px 24px;
+    padding-top: 10px;
+}
+&-grey {
+	background-color: var(--tp-grey-color);
+	color: var(--tp-heading-color);
+	border-radius: 30px;
+	padding: 23px 93px;
+	padding-top: 21px;
+    @media #{$lg,$md}{
+        padding: 20px 60px;
+      }
+      @media #{$xs}{
+        padding: 17px 50px;
+        padding-top: 15px;
+        font-size: 15px;
+      }
+    &.active{
+        background-color: var(--tp-theme-color);
+        color: var(--tp-white); 
+    }
+    &:hover{
+        background-color: var(--tp-theme-color);
+        color: var(--tp-white);
+    }
+}
+&-inner {
+	padding: 12px 31px;
+    padding-bottom: 14px;
+	background-color: var(--tp-primary-color);
+	border-radius: 6px;
+    & svg {
+        transform: translateY(-1px);
+        margin-left: 6px;
+    }
+    &-sec{
+        border-radius: 30px;
+        background-color: var(--tp-theme-color);
+        padding: 11px 32.7px;
+        padding-bottom: 13px;
+    }
+}
+}
+
+
+

@@ -1,0 +1,29 @@
+@use '../../utils' as *;
+
+
+.tp-brand{
+    &-item{
+        & svg {
+            opacity: .4;
+            @include transition(.3s);
+        }
+        &:hover{
+            & svg{
+                opacity: 1;
+            }
+        }
+    }
+    &-spacing{
+        @media #{$xs}{
+            padding: 30px 0;
+          }
+    }
+    &-orange{
+      & svg{
+        @include transition(.3s);
+      }
+        &:hover{
+            color: var(--tp-primary-color);
+        }
+    }
+}
